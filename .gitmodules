@@ -1,0 +1,9 @@
+[submodule "microservices/israelnp-temperature-processing"]
+	path = microservices/israelnp-temperature-processing
+	url = https://github.com/israelnp/israelnp-temperature-processing.git
+[submodule "microservices/israelnp-temperature-monitoring"]
+	path = microservices/israelnp-temperature-monitoring
+	url = https://github.com/israelnp/israelnp-temperature-monitoring.git
+[submodule "microservices/israelnp-device-management"]
+	path = microservices/israelnp-device-management
+	url = https://github.com/israelnp/israelnp-device-management.git
